@@ -1,6 +1,6 @@
 <h2>Contact</h2>
 
-<form> method="post">
+<form method="post">
     <label>Nom</label>
     <input name="nom" required>
     <label>Message</label>
@@ -10,6 +10,6 @@
 
 <?php
 if ($_SERVER["REQUEST_METHOD"] === "POST") {
-    echo "<p>Merci " . htmlspecialchars($_POST["nom"])
+    echo "<p>Merci " . htmlspecialchars($_POST["nom"]) . "</p>";
 }
 ?>
